@@ -1,0 +1,40 @@
+# Project Overview
+
+The Ticket Reservation Application is a Java-based Android app for booking tickets to events such as movies, concerts, travel, or sports. Users can browse events, reserve tickets, and receive confirmations digitally. Admins can manage events efficiently.
+
+# Intended Users
+* Customers - end-users who reserve tickets
+* Administrators / Event Organizers - manage events
+
+# Functional Requirements
+## Users
+* Register using email or phone
+* View a list of available events
+* Search and filter events by date, location, or category
+* Cancel reservations
+* Receive confirmations via email or SMS
+
+## Administrators
+* Add new events
+* Edit existing events
+* Cancel events
+
+# Non-Functional Requirements
+* Concurrent users: Firebase backend (handles concurrency automatically)
+* Cloud-based: Firebase firestore
+
+# UI Design
+**Navigation flow:**
+
+Splash Screen → Login/Register → Home (Event List) → Event Details → Reservation Confirmation
+
+**Screens:** 
+1. Splash Screen – logo & loading
+2. Login/Register – email/phone + password
+3. Home – search/filter, RecyclerView for events
+4. Event Details – event info, reserve ticket button
+5. Reservation Confirmation – reservation ID & status
+6. Admin Dashboard – add/edit/cancel events
+
+# Architecture
+UI (Activities) → ViewModel → Service Layer → Repository → Database / Cloud
