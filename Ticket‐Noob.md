@@ -38,3 +38,7 @@ Splash Screen → Login/Register → Home (Event List) → Event Details → Res
 
 # Architecture
 UI (Activities) → ViewModel → Service Layer → Repository → Database / Cloud
+
+# Domain Model Diagram
+
+# Database Schema Design
