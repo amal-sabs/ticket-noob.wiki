@@ -43,3 +43,7 @@ UI (Activities) → ViewModel → Service Layer → Repository → Database / Cl
 <img width="656" height="189" alt="domainModel345 drawio" src="https://github.com/user-attachments/assets/3494c947-c499-4a53-93fe-44c8331cf2ba" />
 
 # Database Schema Design
+
+| USERS | EVENTS | Reservation |
+|---|---|---|
+| user_id (PK)<br>name<br>email (unique)<br>phone (unique)<br>password_hash<br>role (CUSTOMER / ADMIN)<br>created_at | event_id (PK)<br>title<br>description<br>date<br>location<br>category<br>price<br>capacity<br>available_seats<br>status (ACTIVE / CANCELLED)<br>created_by (FK → USERS.user_id)<br>created_at | reservation_id (PK)<br>user_id (FK → USERS.user_id)<br>event_id (FK → EVENTS.event_id)<br>ticket_count<br>reservation_date<br>status (CONFIRMED / CANCELLED) |
