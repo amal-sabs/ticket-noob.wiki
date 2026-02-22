@@ -40,5 +40,6 @@ Splash Screen → Login/Register → Home (Event List) → Event Details → Res
 UI (Activities) → ViewModel → Service Layer → Repository → Database / Cloud
 
 # Domain Model Diagram
+<img width="656" height="189" alt="domainModel345 drawio" src="https://github.com/user-attachments/assets/3494c947-c499-4a53-93fe-44c8331cf2ba" />
 
 # Database Schema Design
